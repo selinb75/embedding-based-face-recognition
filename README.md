@@ -63,6 +63,8 @@ Yüz kayıtları oturum süresince bellekte tutulmaktadır.
 - [Ali Cansu](https://github.com/)
 - [Rümeysa Aydın](https://github.com/)
 
+## Proje Demosu
+<img width="1862" height="968" alt="Ekran görüntüsü 2026-12-27 173210" src="https://github.com/user-attachments/assets/a9ad1590-a800-4808-8570-65ab457a8c28" />
 
 
 
