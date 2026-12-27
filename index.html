@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yüz Tanıyıcı</title>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      font: 15px/1.5 system-ui, sans-serif;
+      background: #14161a;
+      color: #e7e9ee;
+    }
+
+    h1 {
+      font-size: 20px;
+      margin: 0 0 4px;
+    }
+
+    .kucuk {
+      color: #9aa3b2;
+      margin: 0 0 16px;
+    }
+
+    .satir {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    button {
+      font: inherit;
+      padding: 6px 12px;
+      border: 1px solid #3a4150;
+      border-radius: 8px;
+      background: #232936;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: .45;
+      cursor: not-allowed;
+    }
+
+    input[type="text"] {
+      font: inherit;
+      padding: 6px 10px;
+      width: 130px;
+      border: 1px solid #3a4150;
+      border-radius: 8px;
+      background: #1b2029;
+      color: inherit;
+    }
+
+    #tuval {
+      width: 320px;
+      height: 240px;
+      display: block;
+      border-radius: 12px;
+      background: #0e1014;
+      margin-bottom: 12px;
+    }
+
+    #kamera {
+      position: fixed;
+      left: -4000px;
+      top: 0;
+      width: 2px;
+      height: 2px;
+    }
+
+    #durum,
+    #olcum {
+      min-height: 1.5em;
+      color: #9aa3b2;
+      margin: 0 0 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #vektor {
+      min-height: 1.5em;
+      color: #7fd1ae;
+      margin: 0 0 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .etiket {
+      color: #9aa3b2;
+    }
+
+    #esik-deger {
+      font-variant-numeric: tabular-nums;
+    }
+
+    #sonuc {
+      font-weight: 600;
+      min-height: 1.5em;
+      margin: 12px 0;
+    }
+
+    #galeri {
+      padding-left: 22px;
+      margin: 0 0 12px;
+    }
+
+    #galeri .sil {
+      margin-left: 8px;
+      padding: 1px 8px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Yüz Tanıyıcı</h1>
+  <p class="kucuk">Kamerayı aç; yüzünü bulsun, 1024 sayıya çevirsin, kayıtlı yüzlerle karşılaştırsın.</p>
+
+  <div class="satir">
+    <button id="baslat">Kamerayı başlat</button>
+    <button id="durdur" disabled>Durdur</button>
+  </div>
+  <div class="satir">
+    <input type="text" id="isim" placeholder="isim">
+    <button id="kaydet" disabled>Yüzü kaydet</button>
+  </div>
+
+  <video id="kamera" playsinline muted hidden></video>
+  <canvas id="tuval" width="640" height="480"></canvas>
+
+  <img id="img-canva" hidden>
+  <p id="yuz-etiket"></p>
+  <p id="durum">Kamera kapalı.</p>
+  <p id="olcum"></p>
+  <p id="vektor"></p>
+
+  <div class="satir">
+    <span class="etiket">Eşik</span>
+    <input type="range" id="esik" min="0.50" max="0.99" step="0.01" value="0.85" disabled>
+    <b id="esik-deger">0.85</b>
+  </div>
+
+  <p id="sonuc"></p>
+  <ol id="galeri"></ol>
+  <button id="temizle" disabled>Tüm yüzleri sil</button>
+
+  <script src="script.js" type="module">
+  </script>
+</body>
+
+</html>
