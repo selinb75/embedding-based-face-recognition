@@ -52,3 +52,17 @@ Bilgisayarlı görü, görüntülerden özellik çıkarımı ve vektör benzerli
 Bu proje eğitim ve prototip geliştirme amacıyla hazırlanmıştır. Profesyonel bir biyometrik kimlik doğrulama sistemi değildir.
 
 Yüz kayıtları oturum süresince bellekte tutulmaktadır.
+
+**Katkı Sağlayanlar:**
+
+- [Muhammet Öztürk](https://github.com/MuhammetOzturk)
+- [Selin Bıçakçı](https://github.com/selinb75)
+- [Semih Altınay](https://github.com/semihaltinay)
+- [Halil İbrahim Soydan](https://github.com/ibrahimhalilsoydan)
+- [Yusuf Koç](https://github.com/YusufKOC2022)
+- [Ali Cansu](https://github.com/)
+- [Rümeysa Aydın](https://github.com/)
+
+
+
+
