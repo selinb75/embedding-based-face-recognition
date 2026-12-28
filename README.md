@@ -53,9 +53,12 @@ Bu proje eğitim ve prototip geliştirme amacıyla hazırlanmıştır. Profesyon
 
 Yüz kayıtları oturum süresince bellekte tutulmaktadır.
 
+**Eğitmen:**
+- [Muhammet Öztürk](https://github.com/MuhammetOzturk)
+
+  
 **Katkı Sağlayanlar:**
 
-- [Muhammet Öztürk](https://github.com/MuhammetOzturk)
 - [Selin Bıçakçı](https://github.com/selinb75)
 - [Semih Altınay](https://github.com/semihaltinay)
 - [İbrahim Halil Soydan](https://github.com/ibrahimhalilsoydan)
